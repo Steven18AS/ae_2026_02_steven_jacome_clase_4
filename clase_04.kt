@@ -37,3 +37,29 @@ fun main() {
         "Inactivo"
     }
     println("El estudiante ${student.name} esta $status")
+
+    val student2= Student(
+    	id= 2,
+    	name= "Joel",
+    	email= "Joel@gmail.com",
+        grade= 5,
+        isActive= true
+    )
+    
+    val student3= Student(
+    	id= 3,
+    	name= "Isaac",
+    	email= "Isaac@gmail.com",
+        grade= 10,
+        isActive= true
+    )
+    
+    val students = list0f(student, student2, student3)
+    println(stdudents)
+    
+    for (student in students){
+        if(miVariable.isActive){
+        	println("${student.name} - ${student.grade}")
+        }
+    }
+    

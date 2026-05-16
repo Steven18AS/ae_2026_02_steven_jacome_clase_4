@@ -14,3 +14,19 @@ fun main() {
     )
     println(student)
 }
+//tercer comit
+fun main() {
+    val student= Student(
+    	id= 1,
+    	name= "Steven",
+    	email= "steven@gmail.com",
+        grade= 8,
+        isActive= true
+    )
+    println(student)
+    if(student.isACtive){
+        println("El estudiante ${student.name} esta activo")
+    } else{
+        println("El estudiante %{student.name} No esta activo")
+    }
+}

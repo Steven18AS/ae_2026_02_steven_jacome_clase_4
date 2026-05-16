@@ -5,4 +5,12 @@ fun main() {
     val lastName: String = "Jacome"
     println("Hola $name $lastName" )
 }
-//
+
+fun main() {
+    val student= Student(
+    	id= 1,
+    	name= "Steven",
+    	email= "steven@gmail.com"
+    )
+    println(student)
+}
